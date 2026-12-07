@@ -2,7 +2,41 @@
   "colorPalette": "electric-blue",
   "glassSurfaces": false,
   "glassmorphic": false,
+  "axiDesign": false,
   "entries": [
+    {
+      "id": "20261207-095717-xwwn",
+      "title": "Follow This Tag",
+      "commanders": [
+        "Follow This Tag"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-07T14:57:17.000Z",
+      "dateEnd": "2026-12-07T15:48:23.170Z",
+      "dateLabel": "12/7/2026, 9:57:17 AM - 12/7/2026, 10:48:23 AM",
+      "url": "https://stats7190.github.io/WvW-Logs2/?report=20261207-095717-xwwn",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 65,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 29
+      }
+    },
     {
       "id": "20260911-091141-62qz",
       "title": "Kingofmesmers",
